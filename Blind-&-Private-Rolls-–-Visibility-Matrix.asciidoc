@@ -1,0 +1,74 @@
+[%header,cols="^1,^1,^1,^1,4,4,4"]
+|===
+| No.
+| Hide blind skill rolls from the roller
+| Hide other players secret messages
+| Roll Type
+| Roller
+| GM
+| Other Player
+
+| 1
+| on
+| on
+| blind
+| Roller sees and hears Ghost Dice but no Chat Card
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 2
+| on
+| on
+| private
+| Roller sees and hears Public Dice and sees the result in chat
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 3
+| on
+| off
+| blind
+| Roller sees and hears Ghost Dice but no Chat Card
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 4
+| on
+| off
+| private
+| Roller sees and hears Public Dice and sees the result in chat
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear Ghost Dice and see an obscured Chat Card
+
+| 5
+| off
+| on
+| blind
+| Roller sees and hears Ghost Dice and sees an obscured Chat Card
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 6
+| off
+| on
+| private
+| Roller sees and hears Public Dice and sees the result in chat
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 7
+| off
+| off
+| blind
+| Roller sees and hears Ghost Dice and sees an obscured Chat Card
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear no dice and no Chat Card
+
+| 8
+| off
+| off
+| private
+| Roller sees and hears Public Dice and sees the result in chat
+| GM sees and hears Public Dice and sees the result in chat
+| Other Players see and hear Ghost Dice and see an obscured Chat Card
+|===
